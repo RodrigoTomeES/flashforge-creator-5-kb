@@ -68,9 +68,9 @@ Detailed step-to-step instructions can be found in [maintenance page](maintenanc
 
 # Creator 5 In Action [\[wiki §\]](https://wiki.flashforge.com/en/creator-series/creator-5-series#creator-5-in-action)
 
-| [Poop Bin for Creator 5](waste-filament-box.md) | [Bowden Clip](https://wiki.flashforge.com/en/ad5x/AD5XBowdenClip) |
-| --- | --- |
-| ![pic1.png](https://wiki.flashforge.com/resource/pictures/%E4%B8%AD%E6%96%87/creator5/other/pic1.png) | ![ad5x\_bowden\_clip.png](https://wiki.flashforge.com/resource/pictures/enclosure/ad5x_bowden_clip.png) |
+| [Poop Bin for Creator 5](waste-filament-box.md) | [Bowden Clip](https://wiki.flashforge.com/en/ad5x/AD5XBowdenClip) | [Enclosure](enclosure.md) |
+| --- | --- | --- |
+| ![pic1.png](https://wiki.flashforge.com/resource/pictures/%E4%B8%AD%E6%96%87/creator5/other/pic1.png) | ![ad5x\_bowden\_clip.png](https://wiki.flashforge.com/resource/pictures/enclosure/ad5x_bowden_clip.png) | ![封箱.png](https://wiki.flashforge.com/resource/pictures/enclosure/%E5%B0%81%E7%AE%B1.png) |
 
 # Learn More [\[wiki §\]](https://wiki.flashforge.com/en/creator-series/creator-5-series#learn-more)
 

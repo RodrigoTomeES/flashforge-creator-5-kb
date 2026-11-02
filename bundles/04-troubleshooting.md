@@ -4,7 +4,7 @@
 > (https://wiki.flashforge.com/en/creator-series/creator-5-series).
 > When answering from this document, always reference the `Source:` URL of
 > the section you used so the user can verify it on the official wiki.
-> Last updated: 2026-10-26
+> Last updated: 2026-11-02
 
 ---
 
@@ -211,6 +211,23 @@ Some third-party filament spools have sharp edges or protrusions inside the spoo
 ![20260701-131049.jpg](https://wiki.flashforge.com/resource/pictures/%E4%B8%AD%E6%96%87/creator5/quality/20260701-131049.jpg)
 
 3.  Mount the spool onto the spool holder and print as usual. This will help improve the issue.
+
+### 9\. How to Fix a Dislodged Linear Bearing [\[wiki §\]](https://wiki.flashforge.com/en/creator-series/creator-5-series/troubleshooting-equipment-usage-issues#h-9-how-to-fix-a-dislodged-linear-bearing)
+
+1.  Tilt the printer backward so that the screen side faces upward. Move the print bed to a position approximately one-third of the way along the linear shaft from the extruder, as shown below.
+
+![linearbearing1.png](https://wiki.flashforge.com/resource/pictures/%E4%B8%AD%E6%96%87/creator5/other/linearbearing1.png)
+
+2.  Apply AB glue evenly around the retaining-ring groove at the top of the dislodged linear bearing. Slowly rotate the bearing while applying the glue to ensure the entire groove is filled. Apply enough glue for a small amount to overflow the groove, as shown below.
+
+![linearbearing2.png](https://wiki.flashforge.com/resource/pictures/%E4%B8%AD%E6%96%87/creator5/other/linearbearing2.png)  
+![linearbearing3.png](https://wiki.flashforge.com/resource/pictures/%E4%B8%AD%E6%96%87/creator5/other/linearbearing3.png)
+
+3.  Firmly press the linear bearing into the lead screw connector. Check the top of the connector to make sure there is no gap between the bearing and the connector, as shown below.
+
+![linearbearing4.png](https://wiki.flashforge.com/resource/pictures/%E4%B8%AD%E6%96%87/creator5/other/linearbearing4.png)
+
+4.  Return the printer to its upright position and leave it undisturbed until the glue has fully cured. It is recommended to wait 24 hours before printing.
 
 ---
 

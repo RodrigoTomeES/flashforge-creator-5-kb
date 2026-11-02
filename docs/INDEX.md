@@ -1,6 +1,6 @@
 # FlashForge Creator 5 Series — Wiki Mirror Index
 
-Mirrored from the official FlashForge wiki on 2026-10-26.
+Mirrored from the official FlashForge wiki on 2026-11-02.
 Root page: https://wiki.flashforge.com/en/creator-series/creator-5-series
 
 | Page | Local file | Original wiki URL |
@@ -9,6 +9,7 @@ Root page: https://wiki.flashforge.com/en/creator-series/creator-5-series
 | Creator 5 series | [creator-5-series.md](creator-5-series.md) | https://wiki.flashforge.com/en/creator-series/creator-5-series |
 | User guide for your Creator 5 | [c5-user-guide.md](c5-user-guide.md) | https://wiki.flashforge.com/en/creator-series/creator-5-series/c5-user-guide |
 | User guide for your Creator 5 Pro | [c5p-user-guide.md](c5p-user-guide.md) | https://wiki.flashforge.com/en/creator-series/creator-5-series/c5p-user-guide |
+|  Enclosure For  Crearor 5 | [enclosure.md](enclosure.md) | https://wiki.flashforge.com/en/creator-series/creator-5-series/enclosure |
 | Error code list for Creator 5 series | [error_code_creator_5.md](error_code_creator_5.md) | https://wiki.flashforge.com/en/creator-series/creator-5-series/error_code_creator_5 |
 | FAQ  FOR  Creator 5 | [faq_c5.md](faq_c5.md) | https://wiki.flashforge.com/en/creator-series/creator-5-series/faq_c5 |
 | FAQ For Creator 5 pro | [faq_c5p.md](faq_c5p.md) | https://wiki.flashforge.com/en/creator-series/creator-5-series/faq_c5p |
