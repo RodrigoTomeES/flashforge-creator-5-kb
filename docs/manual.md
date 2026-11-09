@@ -13,7 +13,7 @@ source: https://wiki.flashforge.com/en/creator-series/creator-5-series/manual
 # Printer [\[wiki §\]](https://wiki.flashforge.com/en/creator-series/creator-5-series/manual#printer)
 
 -   [Unboxing your Creator 5](manual/unboxing-your-creator-5.md)
--   [Unboxing your Creator 5 Pro](manual/unboxing-your-creator-5-pro.md)
+-   [Unboxing your Creator 5 Pro](manual/unboxing-your-creator-5p.md)
 -   [Quick-start guide for your Creator 5](manual/quick-start-guide-for-your-creator5.md)
 -   [Quick-start guide for your Creator 5 Pro](manual/quick-start-guide-for-your-creator-5-pro.md)
 -   [Accessories list](manual/accessories-list.md)

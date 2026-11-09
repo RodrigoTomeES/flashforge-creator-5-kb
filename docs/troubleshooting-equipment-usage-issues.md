@@ -174,3 +174,8 @@ Some third-party filament spools have sharp edges or protrusions inside the spoo
 ![linearbearing4.png](https://wiki.flashforge.com/resource/pictures/%E4%B8%AD%E6%96%87/creator5/other/linearbearing4.png)
 
 4.  Return the printer to its upright position and leave it undisturbed until the glue has fully cured. It is recommended to wait 24 hours before printing.
+
+**It is recommended to use the AB glue as follows：**  
+![abpic1.jpg](https://wiki.flashforge.com/resource/pictures/%E4%B8%AD%E6%96%87/creator5/other/abpic1.jpg)  
+![abpic2.jpg](https://wiki.flashforge.com/resource/pictures/%E4%B8%AD%E6%96%87/creator5/other/abpic2.jpg)  
+![abpic3.jpg](https://wiki.flashforge.com/resource/pictures/%E4%B8%AD%E6%96%87/creator5/other/abpic3.jpg)

@@ -27,7 +27,7 @@ Read more about the products on our official website below:
 # Quick Start [\[wiki §\]](https://wiki.flashforge.com/en/creator-series/creator-5-series#quick-start)
 
 -   [Unboxing your creator 5](manual/unboxing-your-creator-5.md)
--   [Unboxing your creator 5 pro](manual/unboxing-your-creator-5-pro.md)
+-   [Unboxing your creator 5 pro](https://wiki.flashforge.com/en/creator-series/creator-5-series/manual/unboxing-your-creator-5-pro)
 -   [Notice](manual/notice.md)
 -   [Accessories](manual/accessories-list.md)
 -   [Basic Setup](manual/printer-setup.md)
