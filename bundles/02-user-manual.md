@@ -4,7 +4,7 @@
 > (https://wiki.flashforge.com/en/creator-series/creator-5-series).
 > When answering from this document, always reference the `Source:` URL of
 > the section you used so the user can verify it on the official wiki.
-> Last updated: 2026-11-09
+> Last updated: 2026-11-23
 
 ---
 
@@ -20,7 +20,7 @@ Source: https://wiki.flashforge.com/en/creator-series/creator-5-series/manual
 ## Printer [\[wiki §\]](https://wiki.flashforge.com/en/creator-series/creator-5-series/manual#printer)
 
 -   [Unboxing your Creator 5](https://wiki.flashforge.com/en/creator-series/creator-5-series/manual/unboxing-your-creator-5)
--   [Unboxing your Creator 5 Pro](https://wiki.flashforge.com/en/creator-series/creator-5-series/manual/unboxing-your-creator-5p)
+-   [Unboxing your Creator 5 Pro](https://wiki.flashforge.com/en/creator-series/creator-5-series/manual/unboxing-your-creator-5-pro)
 -   [Quick-start guide for your Creator 5](https://wiki.flashforge.com/en/creator-series/creator-5-series/manual/quick-start-guide-for-your-creator5)
 -   [Quick-start guide for your Creator 5 Pro](https://wiki.flashforge.com/en/creator-series/creator-5-series/manual/quick-start-guide-for-your-creator-5-pro)
 -   [Accessories list](https://wiki.flashforge.com/en/creator-series/creator-5-series/manual/accessories-list)
