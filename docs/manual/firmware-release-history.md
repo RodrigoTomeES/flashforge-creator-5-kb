@@ -7,6 +7,54 @@ source: https://wiki.flashforge.com/en/creator-series/creator-5-series/manual/fi
 
 # **Creator5 Update log** [\[wiki §\]](https://wiki.flashforge.com/en/creator-series/creator-5-series/manual/firmware-release-history#creator5-update-log)
 
+**Creator5-2.0.2-1.3.3-20261207**
+
+1.Added Portuguese and Hebrew support.
+
+2.Added the ability to cancel the leveling process.
+
+3.Added automatic restart after firmware upgrade, effective only when upgrading from version 2.0.2 to a version above 2.0.2.
+
+4.Improved time-lapse video storage strategy with an automatic cleanup mechanism.
+
+5.Optimized the print sequence for multi-color sequential printing when printing from high to low.
+
+6.Fixed printing issues with models using more than four colors; both Gcode and 3mf files are supported.
+
+7.Fixed the chamber temperature error.
+
+8.Fixed the issue where searching the Wi-Fi list stopped working.
+
+9.Fixed other known issues.
+
+**Creator5-2.0.1-1.3.1-20261029**
+
+1.Added server region switching support.
+
+**Creator5-2.0.0**
+
+1.Added multi-plate print file support.
+
+2.Added filament consistency check.
+
+3.Added a pop-up warning for mixing high and low temperature materials.
+
+4.Added firmware version rollback support.
+
+5.Added historical calibration value records.
+
+6.Optimized factory reset time.
+
+7.Optimized automatic material continuation.
+
+8.Fixed occasional MCU upgrade failures.
+
+9.Fixed occasional SN loss during version upgrades.
+
+10.Fixed the extended print time issue.
+
+11.Fixed other known issues.
+
 **Creator5-1.9.9-1.3.0-20260907**
 
 1\. Important notice: After upgrading, this version cannot be rolled back to V1.9.8 or earlier versions via online or USB drive. Downgrading may result in unknown errors.
@@ -144,6 +192,54 @@ source: https://wiki.flashforge.com/en/creator-series/creator-5-series/manual/fi
 1.First release
 
 # **Creator5Pro Update log** [\[wiki §\]](https://wiki.flashforge.com/en/creator-series/creator-5-series/manual/firmware-release-history#creator5pro-update-log)
+
+**Creator5Pro-2.0.2-1.3.3-20261207**
+
+1.Added Portuguese and Hebrew support.
+
+2.Added the ability to cancel the leveling process.
+
+3.Added automatic restart after firmware upgrade, effective only when upgrading from version 2.0.2 to a version above 2.0.2.
+
+4.Improved time-lapse video storage strategy with an automatic cleanup mechanism.
+
+5.Optimized the print sequence for multi-color sequential printing when printing from high to low.
+
+6.Fixed printing issues with models using more than four colors; both Gcode and 3mf files are supported.
+
+7.Fixed the chamber temperature error.
+
+8.Fixed the issue where searching the Wi-Fi list stopped working.
+
+9.Fixed other known issues.
+
+**Creator5Pro-2.0.1-1.3.1-20261029**
+
+1.Added server region switching support.
+
+**Creator5Pro-2.0.0**
+
+1.Added multi-plate print file support.
+
+2.Added filament consistency check.
+
+3.Added a pop-up warning for mixing high and low temperature materials.
+
+4.Added firmware version rollback support.
+
+5.Added historical calibration value records.
+
+6.Optimized factory reset time.
+
+7.Optimized automatic material continuation.
+
+8.Fixed occasional MCU upgrade failures.
+
+9.Fixed occasional SN loss during version upgrades.
+
+10.Fixed the extended print time issue.
+
+11.Fixed other known issues.
 
 **Creator5Pro-1.9.9-1.3.0-20260907**
 
